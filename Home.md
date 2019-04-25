@@ -9,6 +9,22 @@ Problem: Det tog ett tag att fixa UPDATE, men sedan flöt det på ganska bra. Ja
 Nästa gång: Fortsätta koda så att man kan både skriva posts och se de posts som ligger uppe.
 
 Datum: 2019-04-11 (2.0)
-Gjort: 
+Gjort: Fortsatte koda efter lektionen och fixade så att man kan skriva posts.
+Problem: Himla jobbigt och tog svinlång tid för att jag hade svårt att förstå mig på hur.
+Nästa gång: Koppla posts till användaren som skriver det. Se till att postsen visas korrekt på post-sidan.
+
+Datum:2019-04-25
+Gjort: Fixade så att postsen är kopplade till användaren som skriver dem. Detta ska senare användas för att de ska kunna ändra/ta bort posts. Alla posts ses nu också på post-sidan.
+Problem: Hade ett problem med att endast titeln visades på post-sidan, inte texten. Detta fixade jag. Förstod inte riktigt hur jag skulle koppla postsen till användarna, men det är också fixat.
+Nästa gång: Börja fixa edit- och deletefunktioner för postsen så att användarna kan ändra i sina egna posts. Kanske börja på likes om jag har tid.
+
+Datum:
+Gjort:
+Problem:
+Nästa gång:
+
+
+Datum:
+Gjort:
 Problem:
 Nästa gång:
