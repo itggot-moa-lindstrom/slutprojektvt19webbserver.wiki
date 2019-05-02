@@ -1,5 +1,5 @@
 Datum: 2019-03-28
-Gjort: Påbörjade pråjektet. Jag fixade inloggningsfunktionen och försökte fixa så att man kan redigera sin användarinformation. 
+Gjort: Påbörjade projektet. Jag fixade inloggningsfunktionen och försökte fixa så att man kan redigera sin användarinformation. 
 Problem: Redigeringen av användarinformationen fungerar inte. UPDATE-funktionen ville inte fungera, allt fungerar som det ska förrutom att det finns samma information som innan (alltså inte det man änndrade det till).
 Nästa gång: Fixa UPDATE-funktionen, samt fortsätta på att kunna göra och se posts.
 
