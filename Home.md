@@ -7,7 +7,7 @@ Datum: 2019-04-11
 Gjort: Fixat problemet med UPDATE. Problemet var att det var params istället för sessions... Jag har också börjat på att man ska kunna skriva postsen och var man ska se dem. Jag la också till en table i databasen som postsen och informationen som är relaterad till dem ska ligga i.
 Problem: Det tog ett tag att fixa UPDATE, men sedan flöt det på ganska bra. Jag hade också glömt hur man använda INNER JOIN, så detta fick jag söka upp och ta hjälp av kompisar med.
 Nästa gång: Fortsätta koda så att man kan både skriva posts och se de posts som ligger uppe.
---
+
 Datum: 2019-04-11 (2.0)
 Gjort: Fortsatte koda efter lektionen och fixade så att man kan skriva posts.
 Problem: Himla jobbigt och tog svinlång tid för att jag hade svårt att förstå mig på hur.
