@@ -24,7 +24,7 @@ Problem: Jag började försöka skriva update-funktionen, men den hittar inte id
 Nästa gång: Fixa problemet med id och fortsätt på update-funktionen. Kanske fixa like-funktion om jag hinner.
 
 
-Datum:
-Gjort:
-Problem:
+Datum: 2019-05-02 2.0
+Gjort: Fortsastte koda efter lektionen och fixade id-problemet. Jag hade använt mig av postid istället för userid på ett ställe i app.rb, vilket fick hemsidan att få spasm och inte hitta id.
+Problem: Update-funktionen för att redigera postsen fungerar fortfarande inte. Jag provade att klistra in koden i SQL och då fungerade det, men jag tror att problemet kan ligga i params eller liknande.
 Nästa gång:
