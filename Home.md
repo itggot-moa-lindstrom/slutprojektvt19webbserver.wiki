@@ -7,21 +7,21 @@ Datum: 2019-04-11
 Gjort: Fixat problemet med UPDATE. Problemet var att det var params istället för sessions... Jag har också börjat på att man ska kunna skriva postsen och var man ska se dem. Jag la också till en table i databasen som postsen och informationen som är relaterad till dem ska ligga i.
 Problem: Det tog ett tag att fixa UPDATE, men sedan flöt det på ganska bra. Jag hade också glömt hur man använda INNER JOIN, så detta fick jag söka upp och ta hjälp av kompisar med.
 Nästa gång: Fortsätta koda så att man kan både skriva posts och se de posts som ligger uppe.
-
+--
 Datum: 2019-04-11 (2.0)
 Gjort: Fortsatte koda efter lektionen och fixade så att man kan skriva posts.
 Problem: Himla jobbigt och tog svinlång tid för att jag hade svårt att förstå mig på hur.
 Nästa gång: Koppla posts till användaren som skriver det. Se till att postsen visas korrekt på post-sidan.
 
-Datum:2019-04-25
+Datum: 2019-04-25
 Gjort: Fixade så att postsen är kopplade till användaren som skriver dem. Detta ska senare användas för att de ska kunna ändra/ta bort posts. Alla posts ses nu också på post-sidan.
 Problem: Hade ett problem med att endast titeln visades på post-sidan, inte texten. Detta fixade jag. Förstod inte riktigt hur jag skulle koppla postsen till användarna, men det är också fixat.
 Nästa gång: Börja fixa edit- och deletefunktioner för postsen så att användarna kan ändra i sina egna posts. Kanske börja på likes om jag har tid.
 
-Datum:
-Gjort:
-Problem:
-Nästa gång:
+Datum: 2019-05-02
+Gjort: Började på att kunna edita posts. Man kan komma in på rätt post och skriva in vad man vill ändra titeln och texten till, men jag har inte hunnit fixa update-funktionen.
+Problem: Jag började försöka skriva update-funktionen, men den hittar inte id. Det står bara /myside/ istället för myside/*id*
+Nästa gång: Fixa problemet med id och fortsätt på update-funktionen. Kanske fixa like-funktion om jag hinner.
 
 
 Datum:
