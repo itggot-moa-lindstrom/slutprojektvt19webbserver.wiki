@@ -25,6 +25,11 @@ Nästa gång: Fixa problemet med id och fortsätt på update-funktionen. Kanske 
 
 
 Datum: 2019-05-02 2.0
-Gjort: Fortsastte koda efter lektionen och fixade id-problemet. Jag hade använt mig av postid istället för userid på ett ställe i app.rb, vilket fick hemsidan att få spasm och inte hitta id.
-Problem: Update-funktionen för att redigera postsen fungerar fortfarande inte. Jag provade att klistra in koden i SQL och då fungerade det, men jag tror att problemet kan ligga i params eller liknande.
-Nästa gång:
+Gjort: Fortsastte koda efter lektionen och fixade id-problemet. Jag hade använt mig av postid istället för userid på ett ställe i app.rb, vilket fick hemsidan att få spasm och inte hitta id. Fixade (typ) like-funktionen. Man kan gilla, men det finns inget max-antal på hur mpnga gånger man kan gilla en post.
+Problem: Update-funktionen för att redigera postsen fungerade inte på ett bra tag. Jag provade att klistra in koden i SQL och då fungerade det, men inte på hemsidan. Like-funktionen var också krånglig att förstå sig på. Det var mycket nytt som jag aldrig gjort tidigare (som att man kan ha två stycken queries i en rout). Jag förstod mig dock på det till slut, vilket var härligt.
+Nästa gång: Fixa så att en användare endast kan gilla varje post en gång.
+
+Datum: 2019-05-05
+Gjort: Fixat så att en användare endast kan gilla en post en gång. Man kan gilla alla posts max en gång, vilket inte var fallet innan. Då kunde man gilla alla posts hur många gånger man ville.
+Problem: Det tog en himla lång tid att fatta allt det. Först trodde jag inte att jag behövde göra det för att få en många till många relation, men där hade jag ju fel. Att komma på att jag var tvungen att använda mig av ".flatten" var inte heller solklart.
+Nästa gång: Göra det David säger till att jag måste fixa (vilket kommer inkludera att dela upp app.rb i controller.rb och model.rb).
