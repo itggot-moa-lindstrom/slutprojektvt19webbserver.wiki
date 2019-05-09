@@ -33,3 +33,23 @@ Datum: 2019-05-05
 Gjort: Fixat så att en användare endast kan gilla en post en gång. Man kan gilla alla posts max en gång, vilket inte var fallet innan. Då kunde man gilla alla posts hur många gånger man ville.
 Problem: Det tog en himla lång tid att fatta allt det. Först trodde jag inte att jag behövde göra det för att få en många till många relation, men där hade jag ju fel. Att komma på att jag var tvungen att använda mig av ".flatten" var inte heller solklart.
 Nästa gång: Göra det David säger till att jag måste fixa (vilket kommer inkludera att dela upp app.rb i controller.rb och model.rb).
+
+Datum: 2019-05-09
+Gjort: Laddat ner Git och följt instruktionerna för dokumentationen. Dock inte börjat på den, utan börjat dela upp app.rb i controller.rb och model.rb istället då det kändes som en bättre idé än att börja på dokumentationen innan.
+Problem: Jag har inte kommit så långt på uppdelningen, men jag förstår vad jag ska göra, samt hur jag ska göra det, så det kommer gå bättre nästa gång.
+Nästa gång: Fortsätta på/göra klart uppdelningen och börja dokumentera.
+
+Datum:
+Gjort:
+Problem:
+Nästa gång:
+
+Datum:
+Gjort:
+Problem:
+Nästa gång:
+
+Datum:
+Gjort:
+Problem:
+Nästa gång:
