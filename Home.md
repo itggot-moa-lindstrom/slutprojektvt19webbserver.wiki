@@ -39,10 +39,10 @@ Gjort: Laddat ner Git och följt instruktionerna för dokumentationen. Dock inte
 Problem: Jag har inte kommit så långt på uppdelningen, men jag förstår vad jag ska göra, samt hur jag ska göra det, så det kommer gå bättre nästa gång.
 Nästa gång: Fortsätta på/göra klart uppdelningen och börja dokumentera.
 
-Datum:
-Gjort:
-Problem:
-Nästa gång:
+Datum: 2019-05-16
+Gjort: Fortsatte dela upp koden.
+Problem: Massa felmeddelanden, samt att sidan bara inte ville fungera ibland utan att jag fick några felmeddelanden.
+Nästa gång: Fortsätta med uppdelningen.
 
 Datum:
 Gjort:
